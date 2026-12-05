@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - Conventional Changelog
 
+## [0.3.321](https://github.com/storm-software/storm-ops/releases/tag/conventional-changelog%400.3.321) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+
 ## [0.3.320](https://github.com/storm-software/storm-ops/releases/tag/conventional-changelog%400.3.320) (11/19/2026)
 
 ### Updated Dependencies

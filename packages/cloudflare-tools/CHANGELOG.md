@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Cloudflare Tools
 
+## [0.71.312](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.312) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **workspace-tools** to **v1.297.32**
+
 ## [0.71.311](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.311) (11/19/2026)
 
 ### Updated Dependencies

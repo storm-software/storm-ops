@@ -2,6 +2,16 @@
 
 # Changelog for Storm Ops - Oxlint
 
+## [0.0.127](https://github.com/storm-software/storm-ops/releases/tag/oxlint%400.0.127) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **eslint-plugin-banner** to **v0.0.125**
+- Updated **eslint-plugin-pnpm** to **v0.0.123**
+- Updated **eslint-plugin-tsdoc** to **v0.0.123**
+
 ## [0.0.126](https://github.com/storm-software/storm-ops/releases/tag/oxlint%400.0.126) (11/19/2026)
 
 ### Updated Dependencies

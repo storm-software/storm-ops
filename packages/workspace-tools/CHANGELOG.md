@@ -2,6 +2,22 @@
 
 # Changelog for Storm Ops - Workspace Tools
 
+## [1.297.32](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.32) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **bun-tools** to **v0.0.73**
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **esbuild** to **v0.53.321**
+- Updated **npm-tools** to **v0.6.280**
+- Updated **package-constants** to **v0.1.172**
+- Updated **pnpm-tools** to **v0.7.174**
+- Updated **prettier** to **v0.59.213**
+- Updated **testing-tools** to **v1.119.312**
+- Updated **tsdown** to **v0.45.321**
+- Updated **unbuild** to **v0.57.321**
+
 ## [1.297.31](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.31) (11/19/2026)
 
 ### Continuous Integration
