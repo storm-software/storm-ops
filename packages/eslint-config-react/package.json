@@ -72,7 +72,6 @@
     "eslint": "catalog:",
     "eslint-plugin-astro": "^1.7.0",
     "eslint-plugin-mdx": "^3.8.2",
-    "eslint-plugin-react-compiler": "catalog:",
     "eslint-plugin-react-dom": "catalog:",
     "eslint-plugin-react-hooks": "catalog:",
     "eslint-plugin-react-jsx": "catalog:",

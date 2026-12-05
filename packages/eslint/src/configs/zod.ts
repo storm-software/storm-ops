@@ -1,6 +1,6 @@
 import { GLOB_SRC } from "@storm-software/package-constants/globs";
-import { pluginImportZod } from "../plugins";
 import type { OptionsOverrides, TypedFlatConfigItem } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 /**
  * Config for Import-Zod ESLint plugin
@@ -9,6 +9,7 @@ export async function zod(
   options: OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
   const { overrides = {} } = options;
+  const pluginImportZod = await interopDefault(import("eslint-plugin-import-zod"));
 
   return [
     {

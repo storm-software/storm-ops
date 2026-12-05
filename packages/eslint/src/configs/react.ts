@@ -86,7 +86,6 @@ export async function react(
     "@eslint-react/eslint-plugin",
     "eslint-plugin-react-hooks",
     "eslint-plugin-react-refresh",
-    "eslint-plugin-react-compiler",
     "eslint-plugin-react-dom",
     "eslint-plugin-react-jsx",
     "eslint-plugin-react-naming-convention",
@@ -99,7 +98,6 @@ export async function react(
     pluginReact,
     pluginReactHooks,
     pluginReactRefresh,
-    pluginReactCompiler,
     pluginReactDom,
     pluginReactJsx,
     pluginReactNamingConvention,
@@ -110,7 +108,6 @@ export async function react(
     interopDefault(import("@eslint-react/eslint-plugin")),
     interopDefault(import("eslint-plugin-react-hooks")),
     interopDefault(import("eslint-plugin-react-refresh")),
-    interopDefault(import("eslint-plugin-react-compiler")),
     interopDefault(import("eslint-plugin-react-dom")),
     interopDefault(import("eslint-plugin-react-jsx")),
     interopDefault(import("eslint-plugin-react-naming-convention")),
@@ -133,7 +130,6 @@ export async function react(
         react: pluginReactX,
         "react-hooks": pluginReactHooks,
         "react-refresh": pluginReactRefresh,
-        "react-compiler": pluginReactCompiler,
         "react-dom": pluginReactDom,
         "react-jsx": pluginReactJsx,
         "react-naming-convention": pluginReactNamingConvention,
@@ -189,8 +185,6 @@ export async function react(
             )
           }
         ],
-
-        "react-compiler/react-compiler": "error",
 
         "react-dom/no-void-elements-with-children": "warn",
         "react-dom/no-dangerously-set-innerhtml": "warn",

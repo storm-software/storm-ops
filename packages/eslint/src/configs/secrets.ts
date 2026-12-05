@@ -1,6 +1,5 @@
-import { pluginSecrets } from "../plugins";
 import type { TypedFlatConfigItem } from "../types";
-import { ensurePackages } from "../utils/helpers";
+import { ensurePackages, interopDefault } from "../utils/helpers";
 
 /**
  * Config for No-Secrets ESLint plugin
@@ -9,6 +8,7 @@ export async function secrets(options: {
   json: boolean;
 }): Promise<TypedFlatConfigItem[]> {
   const { json = true } = options;
+  const pluginSecrets = await interopDefault(import("eslint-plugin-no-secrets"));
 
   if (json) {
     await ensurePackages(["eslint-plugin-jsonc"]);

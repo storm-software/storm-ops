@@ -1,11 +1,11 @@
 import { GLOB_TESTS } from "@storm-software/package-constants/globs";
-import { pluginNoOnlyTests, pluginVitest } from "../plugins";
 import type {
   OptionsFiles,
   OptionsIsInEditor,
   OptionsOverrides,
   TypedFlatConfigItem
 } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 // Hold the reference so we don't redeclare the plugin on each call
 let plugin: any;
@@ -14,6 +14,10 @@ export async function test(
   options: OptionsFiles & OptionsIsInEditor & OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
   const { files = GLOB_TESTS, isInEditor = false, overrides = {} } = options;
+  const [pluginVitest, pluginNoOnlyTests] = await Promise.all([
+    interopDefault(import("@vitest/eslint-plugin")),
+    interopDefault(import("eslint-plugin-no-only-tests"))
+  ] as const);
 
   plugin = plugin || {
     ...pluginVitest,
