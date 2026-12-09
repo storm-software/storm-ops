@@ -661,10 +661,11 @@ export class StormReleaseGroupProcessor extends ReleaseGroupProcessor {
 
     // It's a fixed release group, so we can just pick any project in the group
     const anyProject = releaseGroupFilteredProjects.values().next().value;
-    // If already bumped, no need to re-calculate it
-    const { currentVersion, newVersion } = this.#versionData.get(anyProject)!;
-    if (newVersion) {
-      return semver.diff(currentVersion, newVersion);
+    // If already bumped, no need to re-calculate it. Independent groups only
+    // record versionData for bumped projects, so unbumped ones have no entry.
+    const versionData = this.#versionData.get(anyProject);
+    if (versionData?.newVersion) {
+      return semver.diff(versionData.currentVersion!, versionData.newVersion);
     }
 
     return (

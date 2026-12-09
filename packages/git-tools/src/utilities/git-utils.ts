@@ -136,6 +136,12 @@ export async function gitTag({
   try {
     return await execCommand("git", commandArgs);
   } catch (err) {
+    // A re-run of a partially failed release recreates the same tags; skip them
+    // so the run can reach publish for the packages that didn't go out.
+    if (String(err).includes("already exists")) {
+      logFn(`Tag ${tag} already exists, skipping.`);
+      return "";
+    }
     throw new Error(`Unexpected error when creating tag ${tag}:\n\n${err}`);
   }
 }

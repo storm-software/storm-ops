@@ -6,6 +6,15 @@ function commandOutputToString(output: unknown): string {
   return typeof output === "string" ? output : "";
 }
 
+/** Sigstore transparency log / registry hiccups that succeed on retry. */
+export function isTransientPublishError(error: unknown): boolean {
+  const commandError = error as { stdout?: unknown; stderr?: unknown };
+  const output = `${commandOutputToString(commandError?.stdout)}\n${commandOutputToString(commandError?.stderr)}`;
+  return /TLOG_CREATE_ENTRY_ERROR|\((?:500|502|503|504)\)|ECONNRESET|ETIMEDOUT/.test(
+    output
+  );
+}
+
 export function isPreviouslyStagedVersionError(
   error: unknown,
   version: string
