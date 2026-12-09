@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - ESLint Plugin Banner
 
+## [0.0.126](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-banner%400.0.126) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **package-constants** to **v0.1.173**
+- Updated **prettier** to **v0.59.214**
+
 ## [0.0.125](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-banner%400.0.125) (12/05/2026)
 
 ### Updated Dependencies

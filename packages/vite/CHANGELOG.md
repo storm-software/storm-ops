@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Vite
 
+## [0.1.255](https://github.com/storm-software/storm-ops/releases/tag/vite%400.1.255) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **build-tools** to **v0.158.321**
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+
 ## [0.1.254](https://github.com/storm-software/storm-ops/releases/tag/vite%400.1.254) (12/05/2026)
 
 ### Updated Dependencies

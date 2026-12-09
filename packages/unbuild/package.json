@@ -1,6 +1,6 @@
 {
   "name": "@storm-software/unbuild",
-  "version": "0.57.321",
+  "version": "0.57.322",
   "private": false,
   "description": "A package containing `unbuild` utilities for building Storm Software libraries and applications",
   "keywords": [

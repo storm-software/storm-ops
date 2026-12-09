@@ -1,6 +1,6 @@
 {
   "name": "@storm-software/markdownlint",
-  "version": "0.30.315",
+  "version": "0.30.316",
   "private": false,
   "description": "An opinionated collection of markdownlint rules used by Storm Software.",
   "keywords": [

@@ -1,6 +1,6 @@
 {
   "name": "@storm-software/tsup",
-  "version": "0.2.318",
+  "version": "0.2.319",
   "private": false,
   "description": "A package containing bundled patches for tsup.",
   "keywords": ["tsup", "storm", "storm-ops", "storm-software"],

@@ -2,6 +2,19 @@
 
 # Changelog for Storm Ops - ESLint
 
+## [0.170.197](https://github.com/storm-software/storm-ops/releases/tag/eslint%400.170.197) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+- Updated **eslint-plugin-banner** to **v0.0.126**
+- Updated **eslint-plugin-bun** to **v0.0.49**
+- Updated **eslint-plugin-pnpm** to **v0.0.124**
+- Updated **eslint-plugin-tsdoc** to **v0.0.124**
+- Updated **package-constants** to **v0.1.173**
+- Updated **tsdoc** to **v0.13.313**
+
 ## [0.170.196](https://github.com/storm-software/storm-ops/releases/tag/eslint%400.170.196) (12/05/2026)
 
 ### Bug Fixes

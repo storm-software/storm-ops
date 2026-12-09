@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - Pnpm Plugin
 
+## [0.1.271](https://github.com/storm-software/storm-ops/releases/tag/pnpm-plugin%400.1.271) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **package-constants** to **v0.1.173**
+- Updated **testing-tools** to **v1.119.313**
+
 ## [0.1.270](https://github.com/storm-software/storm-ops/releases/tag/pnpm-plugin%400.1.270) (12/05/2026)
 
 ### Updated Dependencies

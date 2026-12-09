@@ -2,6 +2,16 @@
 
 # Changelog for Storm Ops - Bun Tools
 
+## [0.0.74](https://github.com/storm-software/storm-ops/releases/tag/bun-tools%400.0.74) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+- Updated **npm-tools** to **v0.6.281**
+- Updated **package-constants** to **v0.1.173**
+- Updated **testing-tools** to **v1.119.313**
+
 ## [0.0.73](https://github.com/storm-software/storm-ops/releases/tag/bun-tools%400.0.73) (12/05/2026)
 
 ### Updated Dependencies
