@@ -160,13 +160,14 @@ in
         graphify = {
           type = "stdio";
           command = "uv";
+          # `uv run` would sync the workspace's own Python project first, and
+          # the server imports the optional `mcp` extra.
           args = [
+            "tool"
             "run"
-            "--with"
-            "graphifyy"
-            "python"
-            "-m"
-            "graphify.serve"
+            "--from"
+            "graphifyy[mcp]"
+            "graphify-mcp"
             "${config.devenv.root}/graphify-out/graph.json"
           ];
         };
