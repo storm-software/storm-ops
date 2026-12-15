@@ -2,19 +2,22 @@ import {
   GLOB_MARKDOWN,
   GLOB_MARKDOWN_IN_MARKDOWN
 } from "@storm-software/package-constants/globs";
-import markdownlint from "eslint-plugin-markdownlint";
-import markdownlintParser from "eslint-plugin-markdownlint/parser";
 import type {
   OptionsComponentExts,
   OptionsFiles,
   OptionsOverrides,
   TypedFlatConfigItem
 } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 export async function markdown(
   options: OptionsFiles & OptionsComponentExts & OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
   const { files = [GLOB_MARKDOWN], overrides = {} } = options;
+  const [markdownlint, markdownlintParser] = await Promise.all([
+    interopDefault(import("eslint-plugin-markdownlint")),
+    interopDefault(import("eslint-plugin-markdownlint/parser"))
+  ] as const);
 
   return [
     {

@@ -2,6 +2,36 @@
 
 # Changelog for Storm Ops - Cloudflare Tools
 
+## [0.71.313](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.313) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+- Updated **workspace-tools** to **v1.297.33**
+
+## [0.71.312](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.312) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **workspace-tools** to **v1.297.32**
+
+## [0.71.311](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.311) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.95**
+- Updated **config-tools** to **v1.190.159**
+- Updated **workspace-tools** to **v1.297.31**
+
+## [0.71.310](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.310) (11/19/2026)
+
+### Bug Fixes
+
+- **cloudflare-tools:** Resolve issue with error handling in R2 upload executor ([a7530909a](https://github.com/storm-software/storm-ops/commit/a7530909a))
+
 ## [0.71.309](https://github.com/storm-software/storm-ops/releases/tag/cloudflare-tools%400.71.309) (11/19/2026)
 
 ### Updated Dependencies

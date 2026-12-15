@@ -1,7 +1,8 @@
-import { pluginNode } from "../plugins";
 import type { TypedFlatConfigItem } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 export async function node(): Promise<TypedFlatConfigItem[]> {
+  const pluginNode = await interopDefault(import("eslint-plugin-n"));
   return [
     {
       name: "storm/node/rules",

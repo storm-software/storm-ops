@@ -2,6 +2,30 @@
 
 # Changelog for Storm Ops - Terraform Tools
 
+## [0.66.352](https://github.com/storm-software/storm-ops/releases/tag/terraform-tools%400.66.352) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+- Updated **workspace-tools** to **v1.297.33**
+
+## [0.66.351](https://github.com/storm-software/storm-ops/releases/tag/terraform-tools%400.66.351) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **workspace-tools** to **v1.297.32**
+
+## [0.66.350](https://github.com/storm-software/storm-ops/releases/tag/terraform-tools%400.66.350) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.95**
+- Updated **config-tools** to **v1.190.159**
+- Updated **workspace-tools** to **v1.297.31**
+
 ## [0.66.349](https://github.com/storm-software/storm-ops/releases/tag/terraform-tools%400.66.349) (11/19/2026)
 
 ### Updated Dependencies

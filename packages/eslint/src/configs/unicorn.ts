@@ -1,9 +1,11 @@
-import { pluginUnicorn } from "../plugins";
 import type { OptionsUnicorn, TypedFlatConfigItem } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 export async function unicorn(
   options: OptionsUnicorn = {}
 ): Promise<TypedFlatConfigItem[]> {
+  const pluginUnicorn = await interopDefault(import("eslint-plugin-unicorn"));
+
   return [
     {
       name: "storm/unicorn/rules",

@@ -2,6 +2,48 @@
 
 # Changelog for Storm Ops - Storm Config
 
+## [0.28.376](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.376) (12/10/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.405**
+
+## [0.28.375](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.375) (12/10/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.404**
+
+## [0.28.374](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.374) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.403**
+
+## [0.28.373](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.373) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.402**
+
+## [0.28.372](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.372) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.401**
+
+## [0.28.371](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.371) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.400**
+
+## [0.28.370](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.370) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.399**
+
 ## [0.28.369](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.369) (11/19/2026)
 
 ### Updated Dependencies

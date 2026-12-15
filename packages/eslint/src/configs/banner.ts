@@ -1,6 +1,4 @@
-import { tryGetWorkspaceConfig } from "@storm-software/config-tools";
-import plugin from "@storm-software/eslint-plugin-banner";
-import { Options } from "@storm-software/eslint-plugin-banner/rules/banner";
+import type { Options } from "@storm-software/eslint-plugin-banner/rules/banner";
 import defu from "defu";
 import type {
   OptionsBanner,
@@ -8,12 +6,17 @@ import type {
   OptionsOverrides,
   TypedFlatConfigItem
 } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 export async function banner(
   options: Partial<OptionsBanner> & OptionsIsInEditor & OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
   const { overrides = {}, ...rest } = options;
 
+  const [{ tryGetWorkspaceConfig }, plugin] = await Promise.all([
+    import("@storm-software/config-tools"),
+    interopDefault(import("@storm-software/eslint-plugin-banner"))
+  ] as const);
   const workspaceConfig = await tryGetWorkspaceConfig();
 
   return [

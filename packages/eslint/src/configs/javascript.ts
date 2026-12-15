@@ -1,12 +1,12 @@
 import defu from "defu";
 import globalsLib from "globals";
-import { pluginUnusedImports } from "../plugins";
 import type {
   OptionsIsInEditor,
   OptionsJavascript,
   OptionsOverrides,
   TypedFlatConfigItem
 } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 export async function javascript(
   options: Partial<OptionsJavascript> &
@@ -14,6 +14,7 @@ export async function javascript(
     OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
   const { overrides = {}, globals = {} } = options;
+  const pluginUnusedImports = await interopDefault(import("eslint-plugin-unused-imports"));
 
   return [
     {

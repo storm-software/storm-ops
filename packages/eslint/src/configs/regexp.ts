@@ -1,4 +1,3 @@
-import { configs } from "eslint-plugin-regexp";
 import type {
   OptionsOverrides,
   OptionsRegExp,
@@ -8,6 +7,7 @@ import type {
 export async function regexp(
   options: OptionsRegExp & OptionsOverrides = {}
 ): Promise<TypedFlatConfigItem[]> {
+  const { configs } = await import("eslint-plugin-regexp");
   const config = configs["flat/recommended"] as TypedFlatConfigItem;
 
   const rules = {

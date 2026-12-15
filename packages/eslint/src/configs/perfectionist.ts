@@ -1,5 +1,5 @@
-import { pluginPerfectionist } from "../plugins";
 import type { TypedFlatConfigItem } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 /**
  * Perfectionist plugin for props and items sorting.
@@ -7,6 +7,7 @@ import type { TypedFlatConfigItem } from "../types";
  * @see https://github.com/azat-io/eslint-plugin-perfectionist
  */
 export async function perfectionist(): Promise<TypedFlatConfigItem[]> {
+  const pluginPerfectionist = await interopDefault(import("eslint-plugin-perfectionist"));
   return [
     {
       name: "storm/perfectionist/rules",

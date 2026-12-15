@@ -1,6 +1,6 @@
 {
   "name": "@storm-software/eslint",
-  "version": "0.170.194",
+  "version": "0.170.197",
   "private": false,
   "description": "A package containing the base ESLint configuration used by Storm Software across many projects.",
   "keywords": [
@@ -55,6 +55,8 @@
       "import": "./dist/index.mjs",
       "require": "./dist/index.cjs"
     },
+    "./rolldown-runtime-Bc0pwXKd": "./dist/rolldown-runtime-Bc0pwXKd.cjs",
+    "./rolldown-runtime-DegdyBIC": "./dist/rolldown-runtime-DegdyBIC.mjs",
     "./*": "./*"
   },
   "main": "./dist/index.cjs",
@@ -146,7 +148,6 @@
     "eslint-plugin-import-x": "^4.17.1",
     "eslint-plugin-import-zod": "^1.2.1",
     "eslint-plugin-mdx": "^3.8.2",
-    "eslint-plugin-react-compiler": "catalog:",
     "eslint-plugin-react-dom": "catalog:",
     "eslint-plugin-react-hooks": "catalog:",
     "eslint-plugin-react-jsx": "catalog:",
@@ -185,7 +186,6 @@
     "eslint-plugin-astro": "^1.2.0",
     "eslint-plugin-format": ">=0.1.0",
     "eslint-plugin-mdx": "^3.8.1",
-    "eslint-plugin-react-compiler": "19.1.0-rc.2",
     "eslint-plugin-react-dom": "^5.18.3",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-jsx": "^5.18.3",
@@ -250,9 +250,6 @@
       "optional": true
     },
     "eslint-plugin-mdx": {
-      "optional": true
-    },
-    "eslint-plugin-react-compiler": {
       "optional": true
     },
     "eslint-plugin-react-dom": {

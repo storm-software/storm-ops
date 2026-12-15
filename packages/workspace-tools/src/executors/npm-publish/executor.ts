@@ -12,7 +12,10 @@ import {
   stripPrivateWorkspaceDeps
 } from "../../utils/package-helpers";
 import { getWorkspacePackageManager } from "../../utils/package-manager";
-import { isPreviouslyStagedVersionError } from "./publish-status";
+import {
+  isPreviouslyStagedVersionError,
+  isTransientPublishError
+} from "./publish-status";
 import type { NpmPublishExecutorSchema } from "./schema.d";
 
 const LARGE_BUFFER = 1024 * 1000000;
@@ -290,16 +293,33 @@ export default async function npmPublishExecutorFn(
       }" `
     );
 
-    const result = execSync(command, {
-      cwd,
-      env: {
-        NPM_ID_TOKEN: token,
-        ...process.env,
-        FORCE_COLOR: "true"
-      },
-      maxBuffer: LARGE_BUFFER,
-      killSignal: "SIGTERM"
-    });
+    const publish = () =>
+      execSync(command, {
+        cwd,
+        env: {
+          NPM_ID_TOKEN: token,
+          ...process.env,
+          FORCE_COLOR: "true"
+        },
+        maxBuffer: LARGE_BUFFER,
+        killSignal: "SIGTERM"
+      });
+
+    let result: Buffer;
+    for (let attempt = 1; ; attempt++) {
+      try {
+        result = publish();
+        break;
+      } catch (err) {
+        if (attempt >= 3 || isDryRun || !isTransientPublishError(err)) {
+          throw err;
+        }
+        console.warn(
+          `Transient error publishing ${packageName}@${currentVersion} (attempt ${attempt}/3), retrying in ${attempt * 15}s...`
+        );
+        await new Promise(resolve => setTimeout(resolve, attempt * 15_000));
+      }
+    }
 
     if (isDryRun) {
       console.info(

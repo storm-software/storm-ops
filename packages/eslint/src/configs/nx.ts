@@ -1,6 +1,6 @@
 import defu from "defu";
-import { pluginNx } from "../plugins";
 import type { OptionsNx, TypedFlatConfigItem } from "../types";
+import { interopDefault } from "../utils/helpers";
 
 /**
  * Config for Nx monorepos
@@ -16,6 +16,7 @@ export async function nx(
     ignoredFiles = [],
     checkObsoleteDependencies = true
   } = options;
+  const pluginNx = await interopDefault(import("@nx/eslint-plugin/nx"));
 
   return [
     {

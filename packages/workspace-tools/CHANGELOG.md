@@ -2,6 +2,62 @@
 
 # Changelog for Storm Ops - Workspace Tools
 
+## [1.297.33](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.33) (12/09/2026)
+
+### Bug Fixes
+
+- **git-tools:** Resolve issue with Git tools' release processing ([83c3e9230](https://github.com/storm-software/storm-ops/commit/83c3e9230))
+
+### Updated Dependencies
+
+- Updated **bun-tools** to **v0.0.74**
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+- Updated **esbuild** to **v0.53.322**
+- Updated **npm-tools** to **v0.6.281**
+- Updated **package-constants** to **v0.1.173**
+- Updated **pnpm-tools** to **v0.7.175**
+- Updated **prettier** to **v0.59.214**
+- Updated **testing-tools** to **v1.119.313**
+- Updated **tsdown** to **v0.45.322**
+- Updated **unbuild** to **v0.57.322**
+
+## [1.297.32](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.32) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **bun-tools** to **v0.0.73**
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+- Updated **esbuild** to **v0.53.321**
+- Updated **npm-tools** to **v0.6.280**
+- Updated **package-constants** to **v0.1.172**
+- Updated **pnpm-tools** to **v0.7.174**
+- Updated **prettier** to **v0.59.213**
+- Updated **testing-tools** to **v1.119.312**
+- Updated **tsdown** to **v0.45.321**
+- Updated **unbuild** to **v0.57.321**
+
+## [1.297.31](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.31) (11/19/2026)
+
+### Continuous Integration
+
+- **monorepo:** Improve the performance of the release process ([fd11d06bf](https://github.com/storm-software/storm-ops/commit/fd11d06bf))
+
+### Updated Dependencies
+
+- Updated **bun-tools** to **v0.0.72**
+- Updated **config** to **v1.138.95**
+- Updated **config-tools** to **v1.190.159**
+- Updated **esbuild** to **v0.53.320**
+- Updated **npm-tools** to **v0.6.279**
+- Updated **package-constants** to **v0.1.171**
+- Updated **pnpm-tools** to **v0.7.173**
+- Updated **prettier** to **v0.59.212**
+- Updated **testing-tools** to **v1.119.311**
+- Updated **tsdown** to **v0.45.320**
+- Updated **unbuild** to **v0.57.320**
+
 ## [1.297.30](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.30) (11/19/2026)
 
 ### Updated Dependencies

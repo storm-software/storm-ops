@@ -2,6 +2,24 @@
 
 # Changelog for Storm Ops - Create Storm Workspace
 
+## [1.97.321](https://github.com/storm-software/storm-ops/releases/tag/create-storm-workspace%401.97.321) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config-tools** to **v1.190.161**
+
+## [1.97.320](https://github.com/storm-software/storm-ops/releases/tag/create-storm-workspace%401.97.320) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config-tools** to **v1.190.160**
+
+## [1.97.319](https://github.com/storm-software/storm-ops/releases/tag/create-storm-workspace%401.97.319) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **config-tools** to **v1.190.159**
+
 ## [1.97.318](https://github.com/storm-software/storm-ops/releases/tag/create-storm-workspace%401.97.318) (11/19/2026)
 
 ### Updated Dependencies

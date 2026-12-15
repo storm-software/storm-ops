@@ -4198,10 +4198,6 @@ Backward pagination arguments
    */
   'radix'?: Linter.RuleEntry<Radix>
   /**
-   * Surfaces diagnostics from React Forget
-   */
-  'react-compiler/react-compiler'?: Linter.RuleEntry<ReactCompilerReactCompiler>
-  /**
    * Disallows DOM elements from using 'dangerouslySetInnerHTML'.
    * @see https://eslint-react.xyz/docs/rules/dom-no-dangerously-set-innerhtml
    */
@@ -4267,10 +4263,10 @@ Backward pagination arguments
    */
   'react-dom/no-unsafe-iframe-sandbox'?: Linter.RuleEntry<[]>
   /**
-   * Disallows 'target="_blank"' without 'rel="noreferrer noopener"'.
+   * Disallows 'target="_blank"' without 'rel="noreferrer"'.
    * @see https://eslint-react.xyz/docs/rules/dom-no-unsafe-target-blank
    */
-  'react-dom/no-unsafe-target-blank'?: Linter.RuleEntry<[]>
+  'react-dom/no-unsafe-target-blank'?: Linter.RuleEntry<ReactDomNoUnsafeTargetBlank>
   /**
    * Replaces usage of 'useFormState' with 'useActionState'.
    * @see https://eslint-react.xyz/docs/rules/dom-no-use-form-state
@@ -4534,7 +4530,7 @@ Backward pagination arguments
   'react/error-boundaries'?: Linter.RuleEntry<[]>
   /**
    * Verifies the list of dependencies for Hooks like 'useEffect' and similar.
-   * @see https://github.com/facebook/react/issues/14920
+   * @see https://github.com/react/react/issues/14920
    */
   'react/exhaustive-deps'?: Linter.RuleEntry<ReactExhaustiveDeps>
   /**
@@ -4653,7 +4649,7 @@ Backward pagination arguments
    */
   'react/no-leaked-conditional-rendering'?: Linter.RuleEntry<[]>
   /**
-   * Enforces that all components have a 'displayName' that can be used in DevTools.
+   * Enforces that anonymous components wrapped in 'memo' or 'forwardRef' have a 'displayName' that can be used in DevTools.
    * @see https://eslint-react.xyz/docs/rules/no-missing-component-display-name
    */
   'react/no-missing-component-display-name'?: Linter.RuleEntry<[]>
@@ -4678,7 +4674,7 @@ Backward pagination arguments
    */
   'react/no-nested-component-definitions'?: Linter.RuleEntry<[]>
   /**
-   * Disallows nesting lazy component declarations inside other components or hooks.
+   * Disallows declaring lazy components that wrap dynamic imports inside other components or hooks.
    * @see https://eslint-react.xyz/docs/rules/no-nested-lazy-component-declarations
    */
   'react/no-nested-lazy-component-declarations'?: Linter.RuleEntry<[]>
@@ -4718,7 +4714,7 @@ Backward pagination arguments
    */
   'react/no-unsafe-component-will-update'?: Linter.RuleEntry<[]>
   /**
-   * Prevents non-stable values (i.e., object literals) from being used as a value for 'Context.Provider'.
+   * Prevents non-stable values (i.e., object literals) from being used as a value for 'Context.Provider' or the '<Context>' shorthand in React 19 and above.
    * @see https://eslint-react.xyz/docs/rules/no-unstable-context-value
    */
   'react/no-unstable-context-value'?: Linter.RuleEntry<[]>
@@ -4748,7 +4744,7 @@ Backward pagination arguments
    */
   'react/no-use-context'?: Linter.RuleEntry<[]>
   /**
-   * Validates that components and hooks are pure by checking that they do not call known-impure functions during render.
+   * Validates that components and hooks are pure by checking that they do not call known-impure functions or construct known-impure objects during render.
    * @see https://eslint-react.xyz/docs/rules/purity
    */
   'react/purity'?: Linter.RuleEntry<[]>
@@ -4783,7 +4779,7 @@ Backward pagination arguments
    */
   'react/unsupported-syntax'?: Linter.RuleEntry<[]>
   /**
-   * Validates that 'useMemo' is called with a callback that returns a value.
+   * Validates 'useMemo' usage: the result must be used and the callback must take no parameters, not be async or a generator, not reassign outer variables, and return a value.
    * @see https://eslint-react.xyz/docs/rules/use-memo
    */
   'react/use-memo'?: Linter.RuleEntry<[]>
@@ -6448,7 +6444,7 @@ Backward pagination arguments
    * Disallow awaiting a value that is not a Thenable
    * @see https://typescript-eslint.io/rules/await-thenable
    */
-  'ts/await-thenable'?: Linter.RuleEntry<[]>
+  'ts/await-thenable'?: Linter.RuleEntry<TsAwaitThenable>
   /**
    * Disallow `@ts-<directive>` comments or require descriptions after directives
    * @see https://typescript-eslint.io/rules/ban-ts-comment
@@ -14960,14 +14956,17 @@ type Quotes = []|[("single" | "double" | "backtick")]|[("single" | "double" | "b
 })]
 // ----- radix -----
 type Radix = []|[("always" | "as-needed")]
-// ----- react-compiler/react-compiler -----
-type ReactCompilerReactCompiler = []|[{
-  [k: string]: unknown | undefined
-}]
 // ----- react-dom/no-unknown-property -----
 type ReactDomNoUnknownProperty = []|[{
+  
   ignore?: string[]
+  
   requireDataLowercase?: boolean
+}]
+// ----- react-dom/no-unsafe-target-blank -----
+type ReactDomNoUnsafeTargetBlank = []|[{
+  
+  allowReferrer?: boolean
 }]
 // ----- react-hooks/capitalized-calls -----
 type ReactHooksCapitalizedCalls = []|[{
@@ -16816,6 +16815,11 @@ type TsArrayType = []|[{
   default?: ("array" | "generic" | "array-simple")
   
   readonly?: ("array" | "generic" | "array-simple")
+}]
+// ----- ts/await-thenable -----
+type TsAwaitThenable = []|[{
+  
+  allowMixedPromiseArrays?: boolean
 }]
 // ----- ts/ban-ts-comment -----
 type TsBanTsComment = []|[{
@@ -18758,4 +18762,4 @@ type Yoda = []|[("always" | "never")]|[("always" | "never"), {
 }]
 
 // Names of all the configs
-export type ConfigNames = "storm/banner" | "storm/bun/setup" | "bun/recommended/package-json" | "bun/recommended/package-json" | "storm/cspell/rules" | "storm/astro/setup" | "storm/astro/rules" | "storm/formatter/setup" | "storm/imports/rules" | "storm/graphql/setup" | "storm/graphql/rules" | "storm/graphql/relay" | "storm/javascript/setup" | "storm/javascript/rules" | "storm/jsx/rules" | "storm/jsdoc/rules" | "storm/jsonc/setup" | "storm/jsonc/rules" | "storm/markdown/setup" | "storm/markdown/rules" | "mdx/flat" | "storm/node/rules" | "storm/nx/setup" | "storm/nx/schema" | "storm/nx/dependency-check" | "storm/nx/module-boundaries" | "storm/next/rules" | "storm/prettier" | "storm/perfectionist/rules" | "storm/pnpm/setup" | "storm/pnpm/package-json" | "storm/pnpm/pnpm-workspace-yaml" | "storm/react/setup" | "storm/react/rules" | "storm/react-native/rules" | "storm/react-query/rules" | "storm/sort/package-json" | "storm/stylistic/rules" | "storm/tamagui/rules" | "storm/secrets/rules" | "storm/storybook/setup" | "storm/storybook/rules" | "storm/storybook/main" | "storm/test/setup" | "storm/test/rules" | "storm/tsdoc/rules" | "storm/toml/setup" | "storm/toml/rules" | "storm/typescript/setup" | "storm/typescript/parser" | "storm/typescript/type-aware-parser" | "storm/typescript/rules" | "storm/typescript/rules-type-aware" | "storm/regexp/rules" | "storm/unicorn/rules" | "storm/unocss" | "storm/yaml/setup" | "storm/yaml/rules" | "storm/zod/rules"
+export type ConfigNames = "storm/banner" | "storm/bun/setup" | "bun/recommended/package-json" | "bun/recommended/package-json" | "storm/cspell/rules" | "storm/astro/setup" | "storm/astro/rules" | "storm/formatter/setup" | "storm/imports/rules" | "storm/graphql/setup" | "storm/graphql/rules" | "storm/graphql/relay" | "storm/javascript/setup" | "storm/javascript/rules" | "storm/jsx/rules" | "storm/jsdoc/rules" | "storm/jsonc/setup" | "storm/jsonc/rules" | "storm/markdown/setup" | "storm/markdown/rules" | "mdx/flat" | "storm/node/rules" | "storm/nx/setup" | "storm/nx/schema" | "storm/nx/dependency-check" | "storm/nx/module-boundaries" | "storm/next/rules" | "storm/prettier" | "storm/perfectionist/rules" | "storm/pnpm/setup" | "storm/pnpm/package-json" | "storm/pnpm/pnpm-workspace-yaml" | "storm/react/setup" | "storm/react/rules" | "storm/react-native/rules" | "storm/react-query/rules" | "storm/sort/package-json" | "storm/stylistic/rules" | "storm/tamagui/rules" | "storm/secrets/rules" | "storm/storybook/setup" | "storm/storybook/rules" | "storm/storybook/main" | "storm/test/setup" | "storm/test/rules" | "storm/tsdoc/rules" | "storm/toml/setup" | "storm/toml/rules" | "storm/typescript/setup" | "storm/typescript/parser" | "storm/typescript/rules" | "storm/regexp/rules" | "storm/unicorn/rules" | "storm/unocss" | "storm/yaml/setup" | "storm/yaml/rules" | "storm/zod/rules"

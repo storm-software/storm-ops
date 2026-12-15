@@ -1,8 +1,4 @@
-import {
-  createProjectGraphAsync,
-  ProjectGraph,
-  readCachedProjectGraph
-} from "@nx/devkit";
+import type { ProjectGraph } from "@nx/devkit";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import type { OptionsPnpm, TypedFlatConfigItem } from "../types";
@@ -31,6 +27,9 @@ export async function bun(
   ] as const);
 
   if (ignoreWorkspaceDeps !== false) {
+    const { createProjectGraphAsync, readCachedProjectGraph } = await import(
+      "@nx/devkit"
+    );
     let projectGraph!: ProjectGraph;
     try {
       projectGraph = readCachedProjectGraph();

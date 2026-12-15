@@ -2,6 +2,27 @@
 
 # Changelog for Storm Ops - Linting Tools
 
+## [1.134.92](https://github.com/storm-software/storm-ops/releases/tag/linting-tools%401.134.92) (12/09/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.97**
+- Updated **config-tools** to **v1.190.161**
+
+## [1.134.91](https://github.com/storm-software/storm-ops/releases/tag/linting-tools%401.134.91) (12/05/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.96**
+- Updated **config-tools** to **v1.190.160**
+
+## [1.134.90](https://github.com/storm-software/storm-ops/releases/tag/linting-tools%401.134.90) (11/19/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.95**
+- Updated **config-tools** to **v1.190.159**
+
 ## [1.134.89](https://github.com/storm-software/storm-ops/releases/tag/linting-tools%401.134.89) (11/19/2026)
 
 ### Updated Dependencies
