@@ -179,7 +179,7 @@ export const getConfigEnv = (): DeepPartial<StormWorkspaceConfig> => {
     },
     skipCache:
       process.env[`${prefix}SKIP_CACHE`] !== undefined
-        ? Boolean(process.env[`${prefix}SKIP_CACHE`])
+        ? process.env[`${prefix}SKIP_CACHE`] === "true"
         : undefined,
     mode:
       ((process.env[`${prefix}MODE`] ??
@@ -218,7 +218,7 @@ export const getConfigEnv = (): DeepPartial<StormWorkspaceConfig> => {
         : undefined,
     skipConfigLogging:
       process.env[`${prefix}SKIP_CONFIG_LOGGING`] !== undefined
-        ? Boolean(process.env[`${prefix}SKIP_CONFIG_LOGGING`])
+        ? process.env[`${prefix}SKIP_CONFIG_LOGGING`] === "true"
         : undefined
   };
 
