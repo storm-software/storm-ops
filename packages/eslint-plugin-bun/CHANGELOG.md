@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - ESLint Plugin Bun
 
+## [0.0.50](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-bun%400.0.50) (12/15/2026)
+
+### Updated Dependencies
+
+- Updated **package-constants** to **v0.1.174**
+- Updated **prettier** to **v0.59.215**
+
 ## [0.0.49](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-bun%400.0.49) (12/09/2026)
 
 ### Updated Dependencies

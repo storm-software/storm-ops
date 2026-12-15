@@ -2,6 +2,15 @@
 
 # Changelog for Storm Ops - Esbuild
 
+## [0.53.323](https://github.com/storm-software/storm-ops/releases/tag/esbuild%400.53.323) (12/15/2026)
+
+### Updated Dependencies
+
+- Updated **build-tools** to **v0.158.322**
+- Updated **config** to **v1.138.98**
+- Updated **config-tools** to **v1.190.162**
+- Updated **tsup** to **v0.2.320**
+
 ## [0.53.322](https://github.com/storm-software/storm-ops/releases/tag/esbuild%400.53.322) (12/09/2026)
 
 ### Updated Dependencies

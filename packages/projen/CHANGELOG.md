@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Projen
 
+## [0.21.353](https://github.com/storm-software/storm-ops/releases/tag/projen%400.21.353) (12/15/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.98**
+- Updated **config-tools** to **v1.190.162**
+- Updated **workspace-tools** to **v1.297.34**
+
 ## [0.21.352](https://github.com/storm-software/storm-ops/releases/tag/projen%400.21.352) (12/09/2026)
 
 ### Updated Dependencies

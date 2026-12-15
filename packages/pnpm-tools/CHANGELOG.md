@@ -2,6 +2,16 @@
 
 # Changelog for Storm Ops - Pnpm Tools
 
+## [0.7.176](https://github.com/storm-software/storm-ops/releases/tag/pnpm-tools%400.7.176) (12/15/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.98**
+- Updated **config-tools** to **v1.190.162**
+- Updated **npm-tools** to **v0.6.282**
+- Updated **package-constants** to **v0.1.174**
+- Updated **testing-tools** to **v1.119.314**
+
 ## [0.7.175](https://github.com/storm-software/storm-ops/releases/tag/pnpm-tools%400.7.175) (12/09/2026)
 
 ### Updated Dependencies

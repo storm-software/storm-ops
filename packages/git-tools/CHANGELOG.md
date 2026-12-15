@@ -2,6 +2,15 @@
 
 # Changelog for Storm Ops - Git Tools
 
+## [2.133.8](https://github.com/storm-software/storm-ops/releases/tag/git-tools%402.133.8) (12/15/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.98**
+- Updated **config-tools** to **v1.190.162**
+- Updated **conventional-changelog** to **v0.3.323**
+- Updated **package-constants** to **v0.1.174**
+
 ## [2.133.7](https://github.com/storm-software/storm-ops/releases/tag/git-tools%402.133.7) (12/09/2026)
 
 ### Bug Fixes
