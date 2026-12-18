@@ -148,15 +148,6 @@ in
       };
 
       mcpServers = {
-        devenv = {
-          type = "stdio";
-          command = "devenv";
-          args = [ "mcp" ];
-          env = {
-            DEVENV_ROOT = config.devenv.root;
-          };
-        };
-
         graphify = {
           type = "stdio";
           command = "uv";
