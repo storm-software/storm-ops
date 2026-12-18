@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Unbuild
 
+## [0.57.324](https://github.com/storm-software/storm-ops/releases/tag/unbuild%400.57.324) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **build-tools** to **v0.158.323**
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+
 ## [0.57.323](https://github.com/storm-software/storm-ops/releases/tag/unbuild%400.57.323) (12/15/2026)
 
 ### Updated Dependencies

@@ -2,6 +2,12 @@
 
 # Changelog for Storm Ops - Markdownlint
 
+## [0.30.318](https://github.com/storm-software/storm-ops/releases/tag/markdownlint%400.30.318) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **testing-tools** to **v1.119.315**
+
 ## [0.30.317](https://github.com/storm-software/storm-ops/releases/tag/markdownlint%400.30.317) (12/15/2026)
 
 ### Updated Dependencies

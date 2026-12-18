@@ -2,6 +2,12 @@
 
 # Changelog for Storm Ops - ESLint Config React
 
+## [0.0.121](https://github.com/storm-software/storm-ops/releases/tag/eslint-config-react%400.0.121) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **eslint** to **v0.170.199**
+
 ## [0.0.120](https://github.com/storm-software/storm-ops/releases/tag/eslint-config-react%400.0.120) (12/15/2026)
 
 ### Updated Dependencies

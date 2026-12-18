@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - ESLint Plugin Tsdoc
 
+## [0.0.126](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-tsdoc%400.0.126) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **package-constants** to **v0.1.175**
+- Updated **prettier** to **v0.59.216**
+- Updated **tsdoc** to **v0.13.315**
+
 ## [0.0.125](https://github.com/storm-software/storm-ops/releases/tag/eslint-plugin-tsdoc%400.0.125) (12/15/2026)
 
 ### Updated Dependencies

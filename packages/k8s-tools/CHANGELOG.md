@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - K8s Tools
 
+## [0.42.354](https://github.com/storm-software/storm-ops/releases/tag/k8s-tools%400.42.354) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+- Updated **workspace-tools** to **v1.297.35**
+
 ## [0.42.353](https://github.com/storm-software/storm-ops/releases/tag/k8s-tools%400.42.353) (12/15/2026)
 
 ### Updated Dependencies

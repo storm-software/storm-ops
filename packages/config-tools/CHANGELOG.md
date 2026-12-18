@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - Config Tools
 
+## [1.190.163](https://github.com/storm-software/storm-ops/releases/tag/config-tools%401.190.163) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.99**
+- Updated **testing-tools** to **v1.119.315**
+
 ## [1.190.162](https://github.com/storm-software/storm-ops/releases/tag/config-tools%401.190.162) (12/15/2026)
 
 ### Bug Fixes

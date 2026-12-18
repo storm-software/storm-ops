@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Tsdown
 
+## [0.45.324](https://github.com/storm-software/storm-ops/releases/tag/tsdown%400.45.324) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **build-tools** to **v0.158.323**
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+
 ## [0.45.323](https://github.com/storm-software/storm-ops/releases/tag/tsdown%400.45.323) (12/15/2026)
 
 ### Updated Dependencies

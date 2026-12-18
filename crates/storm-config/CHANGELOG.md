@@ -2,6 +2,12 @@
 
 # Changelog for Storm Ops - Storm Config
 
+## [0.28.378](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.378) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **storm-workspace** to **v0.19.407**
+
 ## [0.28.377](https://github.com/storm-software/storm-ops/releases/tag/storm-config%400.28.377) (12/15/2026)
 
 ### Updated Dependencies

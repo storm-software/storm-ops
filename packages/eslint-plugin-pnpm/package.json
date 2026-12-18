@@ -1,6 +1,6 @@
 {
   "name": "@storm-software/eslint-plugin-pnpm",
-  "version": "0.0.125",
+  "version": "0.0.126",
   "private": false,
   "description": "An ESLint Plugin that enforces PNPM-related rules in Storm Software projects.",
   "keywords": ["eslint", "eslint-plugin", "storm-software"],
@@ -44,7 +44,7 @@
     "./configs": "./dist/configs/index.mjs",
     "./configs/recommended": "./dist/configs/recommended.mjs",
     "./plugin": "./dist/plugin.mjs",
-    "./plugin-Cj2syz39": "./dist/plugin-Cj2syz39.mjs",
+    "./plugin-CtUN9e-A": "./dist/plugin-CtUN9e-A.mjs",
     "./*": "./*"
   },
   "types": "./dist/index.d.ts",

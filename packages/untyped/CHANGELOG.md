@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - Untyped
 
+## [0.24.305](https://github.com/storm-software/storm-ops/releases/tag/untyped%400.24.305) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+
 ## [0.24.304](https://github.com/storm-software/storm-ops/releases/tag/untyped%400.24.304) (12/15/2026)
 
 ### Updated Dependencies

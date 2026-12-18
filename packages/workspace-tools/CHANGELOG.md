@@ -2,6 +2,26 @@
 
 # Changelog for Storm Ops - Workspace Tools
 
+## [1.297.35](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.35) (12/18/2026)
+
+### Bug Fixes
+
+- **devenv-modules:** Remove the `devenv` mcp server config - caused memory leaks ([4e91487a8](https://github.com/storm-software/storm-ops/commit/4e91487a8))
+
+### Updated Dependencies
+
+- Updated **bun-tools** to **v0.0.76**
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+- Updated **esbuild** to **v0.53.324**
+- Updated **npm-tools** to **v0.6.283**
+- Updated **package-constants** to **v0.1.175**
+- Updated **pnpm-tools** to **v0.7.177**
+- Updated **prettier** to **v0.59.216**
+- Updated **testing-tools** to **v1.119.315**
+- Updated **tsdown** to **v0.45.324**
+- Updated **unbuild** to **v0.57.324**
+
 ## [1.297.34](https://github.com/storm-software/storm-ops/releases/tag/workspace-tools%401.297.34) (12/15/2026)
 
 ### Updated Dependencies

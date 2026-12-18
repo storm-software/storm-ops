@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Tsup
 
+## [0.2.321](https://github.com/storm-software/storm-ops/releases/tag/tsup%400.2.321) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **build-tools** to **v0.158.323**
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+
 ## [0.2.320](https://github.com/storm-software/storm-ops/releases/tag/tsup%400.2.320) (12/15/2026)
 
 ### Updated Dependencies

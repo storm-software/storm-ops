@@ -2,6 +2,13 @@
 
 # Changelog for Storm Ops - Build Tools
 
+## [0.158.323](https://github.com/storm-software/storm-ops/releases/tag/build-tools%400.158.323) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+
 ## [0.158.322](https://github.com/storm-software/storm-ops/releases/tag/build-tools%400.158.322) (12/15/2026)
 
 ### Updated Dependencies

@@ -2,6 +2,14 @@
 
 # Changelog for Storm Ops - Npm Tools
 
+## [0.6.283](https://github.com/storm-software/storm-ops/releases/tag/npm-tools%400.6.283) (12/18/2026)
+
+### Updated Dependencies
+
+- Updated **config** to **v1.138.99**
+- Updated **config-tools** to **v1.190.163**
+- Updated **testing-tools** to **v1.119.315**
+
 ## [0.6.282](https://github.com/storm-software/storm-ops/releases/tag/npm-tools%400.6.282) (12/15/2026)
 
 ### Updated Dependencies
