@@ -3,7 +3,8 @@ import { getConfig } from "@storm-software/config-tools/get-config";
 import { joinPaths } from "@storm-software/config-tools/utilities/correct-paths";
 import { createJiti, type Jiti } from "jiti";
 import { execSync } from "node:child_process";
-import { readFile, writeFile } from "node:fs/promises";
+import { existsSync } from "node:fs";
+import { copyFile, readFile, writeFile } from "node:fs/promises";
 import { format } from "prettier";
 import prettierPlugin from "prettier-plugin-packagejson";
 import { getGitHubTools } from "../../utils/github";
@@ -187,6 +188,16 @@ export default async function npmPublishExecutorFn(
 
   await replaceDepsAliases(jiti, packageRoot, context.root, packageManager);
   await addPackageJsonGitHead(packageRoot);
+
+  const projectChangelogPath = joinPaths(projectRoot, "CHANGELOG.md");
+  const packageChangelogPath = joinPaths(packageRoot, "CHANGELOG.md");
+  if (
+    packageChangelogPath !== projectChangelogPath &&
+    existsSync(projectChangelogPath) &&
+    existsSync(packageChangelogPath)
+  ) {
+    await copyFile(projectChangelogPath, packageChangelogPath);
+  }
 
   const currentVersion = options.version || packageJson.version;
 
